@@ -1,0 +1,125 @@
+/* ======== ESTILOS GERAIS ======== */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    background-color: aliceblue;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ======== CONTAINER ======== */
+.container {
+    background-color: rgb(207, 184, 210);
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    width: 350px;
+    text-align: center;
+}
+
+/* ======== TÍTULO ======== */
+h1 {
+    margin-bottom: 20px;
+    color: #333;
+    font-size: 28px;
+}
+
+/* ======== GRUPO DE INPUT ======== */
+.input-group {
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+    color: #555;
+}
+
+input[type="number"] {
+    width: 95%;
+    padding: 10px;
+    border: 1px solid #bbb;
+    border-radius: 5px;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+/* ======== BOTÕES ======== */
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: #2ecc71;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background-color .3s ease;
+}
+
+button:hover {
+    background-color: #27ae60;
+}
+
+/* ======== RESULTADO ======== */
+.resultado {
+    margin-top: 25px;
+    font-size: 1.6em;
+    font-weight: bold;
+    color: #444;
+}
+
+.resultado span {
+    color: #000;
+}
+
+/* ======== HISTÓRICO ======== */
+h2 {
+    margin-top: 25px;
+    color: #333;
+    font-size: 22px;
+}
+
+#historico {
+    list-style: none;
+    padding: 0;
+    margin-top: 15px;
+    max-height: 180px;
+    overflow-y: auto;
+}
+
+#historico li {
+    background: rgba(255, 255, 255, 0.6);
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    font-size: 14px;
+    display: flex;
+    flex-direction: column;
+    border-left: 4px solid #2ecc71;
+}
+
+/* Botão "Usar" dentro do histórico */
+.usarBtn {
+    margin-top: 8px;
+    padding: 8px;
+    background-color: #3498db;
+    border-radius: 5px;
+}
+
+.usarBtn:hover {
+    background-color: #2980b9;
+}
+#resultadoTabuada li {
+    background: rgba(255, 255, 255, 0.6);
+    padding: 8px;
+    border-radius: 6px;
+    margin-bottom: 8px;
+    border-left: 4px solid #8e44ad;
+}
+
